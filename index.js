@@ -1,0 +1,1 @@
+const baseUrl = "https://www.tencentcloud.com/account/register"
